@@ -5,14 +5,13 @@ body{
 
 }
 
-.resp,{
+.resp{
    max-width: 100%;
    width:auto;
 }
 
-img#imgg{
+#imgg{
     max-width:100px;
-    width: auto;  
 }
 
 ol#tp{
@@ -74,13 +73,9 @@ section.reso{
         justify-content: center;
     }
 
-    div.title{
+    img#imgg,div.title{
         align-content: center;
         margin:auto;
-        padding-right: 155px;
-    }
-    img#imgg{
-        padding-left: 10px;
     }
 
     ol#tp{
@@ -88,10 +83,13 @@ section.reso{
 
     }
 
+    div.title{
+        padding-right:130px;
+    }
 
 }
 footer{
-    padding:2% ;
+    padding:1.5% ;
 }
 
 div{

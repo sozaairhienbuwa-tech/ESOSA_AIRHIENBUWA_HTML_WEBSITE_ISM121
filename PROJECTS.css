@@ -1,0 +1,42 @@
+body{
+    margin:0;
+    color: white;
+    background-color: black;
+
+}
+
+img#imgg{
+    max-width:100px;
+    width: auto;  
+}
+
+ol#tp{
+    margin-top: 30px;
+    margin-bottom: 30px;
+    padding-top: 10px;
+    padding-left: 5px;
+    list-style:none;
+    display: flex;
+    text-indent:25px;
+    text-align: center;
+}
+header{
+    display: flex;
+    top:0;
+    margin: 0;
+    padding: 0;
+    padding-left:10px;
+    position: sticky;
+}
+
+header div:last-child{
+    margin-left: auto;
+}
+
+div.title{
+    text-align: center;
+    width:40%%;
+    height:30%;
+    padding:40px;
+    
+}
