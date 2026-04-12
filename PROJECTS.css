@@ -40,3 +40,92 @@ div.title{
     padding:40px;
     
 }
+
+div.gall_2{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    justify-content: space-evenly;
+    gap: 10px;
+    align-items: center;
+    
+}
+
+video{
+    min-width: 200px;
+    max-width: 100%;
+    margin: 5px;
+}
+
+@media(max-width:700px){
+    section.reso{
+        flex-direction: column;
+        justify-content: center;
+    }
+    div.ski{
+        text-align: justify;
+        background-color: brown;
+        margin:auto;
+        max-width: fit-content;
+    }
+    header,footer{
+        flex-direction: row;
+        justify-content: center;
+    }
+
+    img{
+        align-content: center;
+        max-width: 100%;
+        margin:auto;
+    }
+    video{
+        align-content: center;
+        max-width: 100%;
+        margin:auto;
+    }
+
+    ol#tp{
+        display:none;
+
+    }
+
+    div.title{
+        padding-right:130px;
+    }
+
+}
+
+div.gall{
+    display: block;
+    w
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    max-width: 100%;
+    gap:30px;
+}
+
+
+
+div.main{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+}
+
+footer{
+    padding:1.5% ;
+}
+
+
+ol#ft{
+    list-style: none;
+    justify-content: center;
+    display:flex;
+    flex-direction:row;
+    text-indent:30px;
+    padding:0;
+}
+
