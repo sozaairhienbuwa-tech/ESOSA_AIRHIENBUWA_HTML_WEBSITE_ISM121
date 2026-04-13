@@ -5,6 +5,10 @@ body{
 
 }
 
+section{
+    text-align: center;
+}
+
 img#imgg{
     max-width:100px;
     width: auto;  
@@ -22,6 +26,7 @@ ol#tp{
 }
 header{
     display: flex;
+    flex-direction: row;
     top:0;
     margin: 0;
     padding: 0;
@@ -38,9 +43,33 @@ div.title{
     width:40%%;
     height:30%;
     padding:40px;
+    cursor: pointer;
     
 }
 
+.dropdown{
+    position: relative;
+    align-item:center;
+}
+
+.dropdown-content{
+    display:none;
+    
+    position:absolute;
+    min-width: 300px;
+    background-color:red;
+
+}
+
+.dropdown-content a{
+    display:block;
+    text-align:center;
+    
+}
+
+.dropdown:hover .dropdown-content{
+    display:block;
+}
 div.gall_2{
     display: flex;
     flex-direction: row;
@@ -74,11 +103,17 @@ video{
         justify-content: center;
     }
 
-    img{
-        align-content: center;
-        max-width: 100%;
-        margin:auto;
+    .gall div{
+        column-count: 1 !important;
+        column-gap: 7px;
+        padding:30px;
+        max-width: 1200px;
+        align-items: center;
+
     }
+
+    
+
     video{
         align-content: center;
         max-width: 100%;
@@ -93,26 +128,30 @@ video{
     div.title{
         padding-right:130px;
     }
+    .main{
+        text-align: center;
+    }
 
 }
 
-div.gall{
-    display: block;
-    w
-    justify-content: center;
+
+.gall div{
+    column-count: 3;
+    column-gap: 15px;
+    padding: 15px;
+    gap:5px;
+    width: 100%;
     align-items: center;
-    flex-wrap: wrap;
-    max-width: 100%;
-    gap:30px;
+
 }
 
-
-
-div.main{
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    text-align: center;
+.gall img{
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 15px;
+    display: grid;
+    break-inside: avoid;
+    width: 400px;
 }
 
 footer{

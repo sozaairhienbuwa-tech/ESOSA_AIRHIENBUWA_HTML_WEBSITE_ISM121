@@ -45,9 +45,48 @@ div.title{
     
 }
 
+.main div{
+    row-gap: 30px;
+
+}
+
+div.names{
+    display: flex;
+    gap:5px;
+}
+
+.main img{
+    padding: 15px;
+    padding-top: 50px;
+}
+
+.main div{
+    width: 400px;
+    height: auto;
+}
+
 section{
-    text-align: center;
+    text-align:left;
     background-color: brown;
+}
+
+input[type="text"]{
+    width:160px;
+    border-radius: 5px;
+    height:30px;
+}
+
+input[type = "email"]{
+   width: 362px;
+   height: 30px;
+}
+
+section.main{
+    display: flex;
+    flex-direction: row-reverse;
+    flex-wrap: wrap;
+    justify-content: space-evenly ;
+    padding: 20px;
 }
 
 footer{
