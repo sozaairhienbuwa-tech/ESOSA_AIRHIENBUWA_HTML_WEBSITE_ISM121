@@ -2,7 +2,7 @@ body{
     margin:0;
     color: white;
     background-color: black;
-
+    font-family:Georgia;
 }
 
 .resp{
@@ -31,14 +31,25 @@ header{
     padding: 0;
     padding-left:10px;
     position: sticky;
+    background-color: black;
 }
 
 header div:last-child{
     margin-left: auto;
 }
 
+#tp a{
+    text-decoration: none;
+    color: beige;
+}
+
+#tp a:hover{
+    color: rgb(53, 76, 211);
+}
+
 div.title{
     text-align: center;
+    text-indent: 3px;
     width:40%%;
     height:30%;
     padding:40px;

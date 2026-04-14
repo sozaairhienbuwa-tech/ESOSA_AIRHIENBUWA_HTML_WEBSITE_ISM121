@@ -2,7 +2,7 @@ body{
     margin:0;
     color: white;
     background-color: black;
-
+    font-family:Georgia;
 }
 
 .resp{
@@ -23,7 +23,18 @@ ol#tp{
     display: flex;
     text-indent:25px;
     text-align: center;
+    
 }
+
+#tp a{
+    text-decoration: none;
+    color: beige;
+}
+
+#tp a:hover{
+    color: rgb(53, 76, 211);
+}
+
 header{
     display: flex;
     top:0;
@@ -31,6 +42,7 @@ header{
     padding: 0;
     padding-left:10px;
     position: sticky;
+    background-color: black;
 }
 
 header div:last-child{
@@ -57,6 +69,8 @@ div.names{
 
 .main img{
     padding: 15px;
+    padding-right: 30px;
+    width:400px;
     padding-top: 50px;
 }
 
@@ -65,9 +79,12 @@ div.names{
     height: auto;
 }
 
+input{
+    border: none;
+}
+
 section{
     text-align:left;
-    background-color: brown;
 }
 
 input[type="text"]{
@@ -78,14 +95,25 @@ input[type="text"]{
 
 input[type = "email"]{
    width: 362px;
+   border-radius: 5px;
    height: 30px;
+}
+
+textarea{
+    border-radius: 5px;
+    width: 362px;
+}
+
+button{
+    border-radius: 5px;
 }
 
 section.main{
     display: flex;
     flex-direction: row-reverse;
     flex-wrap: wrap;
-    justify-content: space-evenly ;
+    justify-content:center;
+    gap:25px;
     padding: 20px;
 }
 

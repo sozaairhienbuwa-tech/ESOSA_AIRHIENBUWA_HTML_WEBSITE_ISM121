@@ -2,7 +2,7 @@ body{
     margin:0;
     color: white;
     background-color: black;
-
+    font-family:Georgia;
 }
 
 .resp{
@@ -31,6 +31,7 @@ header{
     padding: 0;
     padding-left:10px;
     position: sticky;
+    background-color: black;
 }
 
 header div:last-child{
@@ -44,6 +45,15 @@ div.title{
     padding:40px;
 }
 
+#tp a{
+    text-decoration: none;
+    color: beige;
+}
+
+#tp a:hover{
+    color: rgb(53, 76, 211);
+}
+
 section{
     display: flex;
     flex-direction: row-reverse;
@@ -54,13 +64,14 @@ section{
 
 .txt{
     text-align: center;
-    background-color: brown;
     width: 500px;
+    margin-top:100px;
+    margin-bottom: 150px;
 }
 
 button{
     border:none;
-    background-color: aqua;
+    background-color: rgb(202, 202, 202);
     padding:15px;
 }
 
