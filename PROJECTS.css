@@ -3,7 +3,13 @@ body{
     color: white;
     background-color: black;
     font-family:Georgia;
+    animation-name:open;
+    animation-duration:2s;
+}
 
+@keyframes open {
+    from{opacity: 0;}
+    to {opacity: 1;}
 }
 
 section{
@@ -50,21 +56,6 @@ div.title{
     
 }
 
-.dropdown{
-    position: relative;
-    display: grid;
-    place-items: center;
-}
-
-.dropdown-content{
-    display:none;
-    position:absolute;
-    min-width: 500px;
-    margin-top: 50%;
-    margin-right:50px;
-    background-color:red;
-
-}
 
 #tp a{
     text-decoration: none;
@@ -79,15 +70,7 @@ video{
     width:60vw;
 }
 
-.dropdown-content a{
-    display:block;
-    text-align:center;
-    
-}
 
-.dropdown:hover .dropdown-content{
-    display:block;
-}
 div.gall_2{
     display: flex;
     flex-direction: row;
@@ -108,7 +91,7 @@ video{
     margin: 5px;
 }
 
-@media only screen and (max-width:700px) and (orientation:portrait){
+@media only screen and (max-width:1000px) and (orientation:portrait){
     section.reso{
         flex-direction: column;
         justify-content: center;
@@ -132,7 +115,6 @@ video{
 
     header div:last-child{
         width:35vw;
-        background-color: red;
         margin-right: 30vw;
     }
 
@@ -160,19 +142,20 @@ video{
         margin:auto;
     }
 
-    ol#tp{
+    div.title,#imgg{
         display:none;
 
     }
 
-    div.title{
-        padding-right:130px;
+    ol#tp{
+        padding-left:290px
     }
+
     .main{
         text-align: center;
     }
 
-}
+}   
 
 .v2{
     display:flex;

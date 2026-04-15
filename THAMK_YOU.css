@@ -3,7 +3,59 @@ body{
     color: white;
     background-color: black;
     font-family:Georgia;
+    animation-name:open;
+    animation-duration:2s;
 }
+
+@keyframes open {
+    from{opacity: 0;}
+    to {opacity: 1;}
+}
+
+
+@media only screen and (max-width:1000px) and (orientation:portrait){
+    section.reso{
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    div.title{
+        display:flex;
+        justify-content:center;
+    }
+
+    section{
+        flex-direction: column !important;
+        align-items:center !important;
+    }
+
+    header,footer{
+        flex-direction: row;
+        justify-content: center;
+    }
+
+
+
+    header div:last-child{
+        width:35vw;
+        margin-right: 30vw;
+    }
+
+
+    
+
+    div.title,#imgg{
+        display:none;
+
+    }
+
+    ol#tp{
+        padding-left:20px
+    }
+
+    
+
+} 
 
 .resp{
    max-width: 100%;
@@ -73,6 +125,10 @@ button{
     border:none;
     background-color: rgb(202, 202, 202);
     padding:15px;
+}
+
+button:hover{
+    background-color: rgb(144, 145, 177);
 }
 
 footer{

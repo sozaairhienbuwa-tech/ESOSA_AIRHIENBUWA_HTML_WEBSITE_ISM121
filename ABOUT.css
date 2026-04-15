@@ -3,6 +3,13 @@ body{
     color: white;
     background-color: black;
     font-family:Georgia;
+    animation-name:open;
+    animation-duration:2s;
+}
+
+@keyframes open {
+    from{opacity: 0;}
+    to {opacity: 1;}
 }
 
 .resp{
@@ -68,11 +75,14 @@ section.reso{
     margin:30px;
 }
 
-@media(max-width:700px){
+@media only screen and (max-width:1000px) and (orientation:portrait) {
     section.reso{
         flex-direction: column;
         justify-content: center;
     }
+
+    
+
     div.ski{
         text-align: justify;
         background-color: brown;
@@ -89,13 +99,13 @@ section.reso{
         margin:auto;
     }
 
-    ol#tp{
+    div.title,#imgg{
         display:none;
 
     }
 
-    div.title{
-        padding-right:130px;
+    ol#tp{
+        padding-left:20px;
     }
 
 }

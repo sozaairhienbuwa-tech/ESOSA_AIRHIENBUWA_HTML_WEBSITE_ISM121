@@ -3,6 +3,13 @@ body{
     color: white;
     background-color: black;
     font-family:Georgia;
+    animation-name:open;
+    animation-duration:2s;
+}
+
+@keyframes open {
+    from{opacity: 0;}
+    to {opacity: 1;}
 }
 
 .resp{
@@ -35,6 +42,51 @@ ol#tp{
     color: rgb(53, 76, 211);
 }
 
+
+@media only screen and (max-width:1000px) and (orientation:portrait){
+    section.reso{
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    div.title{
+        display:flex;
+        justify-content:center;
+    }
+
+
+    header,footer{
+        flex-direction: row;
+        justify-content: center;
+    }
+
+    .main{
+        flex-direction: column !important;
+        align-items:center !important;
+    }
+
+    header div:last-child{
+        width:35vw;
+        margin-right: 30vw;
+    }
+
+    
+
+    
+
+    div.title,#imgg{
+        display:none;
+
+    }
+
+    ol#tp{
+        padding-left:20px
+    }
+
+    
+
+} 
+
 header{
     display: flex;
     top:0;
@@ -43,6 +95,10 @@ header{
     padding-left:10px;
     position: sticky;
     background-color: black;
+}
+
+input{
+    margin-bottom: 15px;
 }
 
 header div:last-child{
@@ -56,6 +112,7 @@ div.title{
     padding:40px;
     
 }
+
 
 .main div{
     row-gap: 30px;
